@@ -1,0 +1,20 @@
+{
+  "name": "visual-code-tuner-monorepo",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "pnpm -r --filter './packages/*' build",
+    "typecheck": "pnpm -r typecheck",
+    "test": "vitest run",
+    "dev:react": "pnpm --filter @vct/react-playground dev",
+    "dev:vue": "pnpm --filter @vct/vue-playground dev",
+    "build:fixtures": "pnpm --filter './fixtures/*' build"
+  },
+  "devDependencies": {
+    "@types/node": "^22.9.0",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11",
+    "vitest": "^2.1.5"
+  }
+}

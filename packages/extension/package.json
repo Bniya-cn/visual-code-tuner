@@ -1,0 +1,19 @@
+{
+  "name": "@vct/extension",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@vct/core": "workspace:*",
+    "@vct/inspector": "workspace:*",
+    "@vct/overlay": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.0.278",
+    "vite": "^5.4.11"
+  }
+}

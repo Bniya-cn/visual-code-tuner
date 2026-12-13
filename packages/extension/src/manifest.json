@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Visual Code Tuner (VCT)",
+  "version": "0.1.0",
+  "description": "Try visual UI edits on any page, inspect component reuse blast radius, and safely write back verified source changes.",
+  "permissions": ["activeTab", "scripting"],
+  "host_permissions": ["http://localhost/*", "http://127.0.0.1/*"],
+  "action": {
+    "default_title": "Toggle Visual Code Tuner"
+  },
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  }
+}
